@@ -4,7 +4,7 @@ Full-Stack Developer
 
 I’m a developer passionate about building web applications, APIs, cloud solutions, and security-focused systems. I enjoy turning ideas into real projects and continuously learning new technologies.
 
-* 💻 Full-Stack Development
+* 💻 Software Development
 * 🛡️ Network Engineer
 * 🔐 Cybersecurity 
 * 🖥️ Linux CLI
