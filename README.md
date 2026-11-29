@@ -13,4 +13,4 @@ I’m a developer passionate about building web applications, APIs, cloud soluti
 
 Build it. Break it. Understand it. Improve it.
 
-I believe the best way to learn technology is to build real projects, solve problems, debug failures, and continuously improve
+I believe the best way to learn technology is to build real projects, solve problems, debug failures, and continuously improve.
