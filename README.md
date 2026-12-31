@@ -4,7 +4,7 @@ Software Developer
 
 I’m a developer passionate about building web applications, APIs, cloud solutions, and security-focused systems. I enjoy turning ideas into real projects and continuously learning new technologies.
 
-* 💻 Software Development
+* 💻 Software Developer
 * 🛡️ Network Engineer
 * 🔐 Cybersecurity 
 * 🖥️ Linux CLI
