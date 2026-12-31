@@ -6,8 +6,6 @@ I’m a developer passionate about building web applications, APIs, cloud soluti
 
 * 🔐 Datacenter Technician 
 * 💻 Software Developer
-* 🛡️ Network Engineer
-* 🖥️ Linux CLI
 
 🧠 My Development Philosophy
 
